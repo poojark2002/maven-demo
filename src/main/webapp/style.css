@@ -9,3 +9,8 @@ h1 {
     font-weight: bold;
     margin-top: 300px;
 }
+h2{
+    color: dark;
+    font: itaian;
+    background-color: green;
+}
