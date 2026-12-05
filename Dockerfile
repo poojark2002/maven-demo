@@ -1,5 +1,5 @@
 
-FROM tomcat:10.1-jdk17-temurin
+FROM tomcat:10.1-jdk25-temurin
 
 RUN rm -rf /usr/local/tomcat/webapps/*
 
